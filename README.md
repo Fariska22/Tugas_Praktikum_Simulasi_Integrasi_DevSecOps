@@ -1,0 +1,2 @@
+# Tugas_Praktikum_Simulasi_Integrasi_DevSecOps
+Repository untuk praktikum Cloud Security dan DevSecOps
